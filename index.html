@@ -322,7 +322,7 @@
     <a class="btn btn-call" style="background:#334155;border:none;" href="tel:+923290066956">0329-0066956</a>
   </div>
 
-  <script>
+    <script>
     const waBase = "https://whatsapp.com";
     const defaultMsg = "Assalam-o-Alaikum Hamza Cooling Center, mujhe AC service/repair book karwani hai.";
     document.getElementById("waTopBtn").href = waBase + encodeURIComponent(defaultMsg);
@@ -353,8 +353,8 @@
         "Service: " + service,
         notes ? "Details: " + notes : ""
       ].filter(Boolean).join("\n");
-      window.open(waBase + encodeURIComponent(msg), "_blank", "noopener");
+      window.location.href = waBase + encodeURIComponent(msg);
     });
-  </script>
+    </script>
 </body>
 </html>

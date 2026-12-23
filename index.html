@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hamza Cooling Center & PCB Specialist | Faisalabad</title>
+  <meta name="description" content="PVTC Certified PCB Repair Technician (85%, Grade A), 1-Year HVACR Diploma holder, and Gree/EcoStar Authorized Installation Partner in Faisalabad." />
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --navy: #091326;
+      --blue: #0284c7;
+      --primary: #0b5ed7;
+      --dark: #0f172a;
+      --muted: #475569;
+      --wa: #16a34a;
+      --border: #e2e8f0;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: system-ui, -apple-system, sans-serif; }
+    body { background: var(--bg); color: var(--dark); line-height: 1.5; padding-bottom: 84px; }
+    header {
+      background: linear-gradient(135deg, var(--navy), var(--blue));
+      color: #fff;
+      padding: 20px 18px 36px;
+      text-align: center;
+    }
+    .topbar { max-width: 980px; margin: 0 auto 14px; display: flex; justify-content: flex-end; }
+    .lang-btn {
+      background: rgba(255, 255, 255, 0.16);
+      border: 1px solid rgba(255, 255, 255, 0.45);
+      color: #fff;
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .badge {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.16);
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      padding: 5px 14px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      margin-bottom: 12px;
+    }
+    header h1 { font-size: 28px; margin-bottom: 10px; }
+    header p { max-width: 680px; margin: 0 auto 20px; color: #e2e8f0; font-size: 15px; }
+    .btns { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; }
+    .btn {
+      display: inline-block;
+      padding: 11px 18px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 14px;
+      color: #fff;
+      border: none;
+      cursor: pointer;
+    }
+    .btn-wa { background: var(--wa); }
+    .btn-call { background: rgba(255, 255, 255, 0.18); border: 1px solid rgba(255, 255, 255, 0.45); }
+    .trust-strip {
+      max-width: 980px;
+      margin: -18px auto 0;
+      padding: 0 16px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 10px;
+    }
+    .trust-item {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px 14px;
+      font-size: 13px;
+      font-weight: 700;
+      text-align: center;
+      box-shadow: 0 4px 12px rgba(9, 19, 38, 0.06);
+    }
+    main { max-width: 980px; margin: 22px auto; padding: 0 16px; }
+    h2 { font-size: 21px; margin: 26px 0 12px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 14px; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-top: 3px solid var(--blue);
+      border-radius: 14px;
+      padding: 18px;
+      box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+    }
+    .card h3 { font-size: 16px; margin-bottom: 6px; }
+    .price { font-size: 20px; font-weight: 800; color: var(--primary); margin-bottom: 6px; }
+    .card p { font-size: 14px; color: var(--muted); }
+    .cert-meta { font-size: 12px; color: var(--primary); font-weight: 700; margin-bottom: 6px; }
+    .guarantee {
+      background: #ecfdf5;
+      border: 1px solid #86efac;
+      color: #14532d;
+      padding: 16px 18px;
+      border-radius: 14px;
+      margin-top: 18px;
+      font-size: 14px;
+    }
+    .winter-note {
+      background: #eff6ff;
+      border: 1px solid #93c5fd;
+      color: #1e3a8a;
+      padding: 14px 18px;
+      border-radius: 14px;
+      margin-top: 12px;
+      font-size: 14px;
+    }
+    .gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 12px; }
+    .photo-card {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .photo-card img { width: 100%; height: 150px; object-fit: cover; display: block; background: #e2e8f0; }
+    .photo-card span { display: block; padding: 10px 12px; font-weight: 600; color: var(--dark); }
+    .split { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 16px; margin-top: 10px; }
+    .box {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px;
+      box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+    }
+    label { display: block; font-size: 13px; font-weight: 600; margin: 8px 0 4px; }
+    input, select, textarea {
+      width: 100%;
+      padding: 10px 12px;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      font-size: 14px;
+      background: #fff;
+    }
+    textarea { min-height: 70px; resize: vertical; margin-bottom: 12px; }
+    .faq details {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px 14px;
+      margin-bottom: 8px;
+      font-size: 14px;
+    }
+    .faq summary { font-weight: 700; cursor: pointer; }
+    .faq p { color: var(--muted); margin-top: 6px; }
+    footer { text-align: center; color: var(--muted); font-size: 13px; margin-top: 26px; }
+    .sticky-bar {
+      position: fixed;
+      bottom: 0; left: 0; right: 0;
+      background: #fff;
+      border-top: 1px solid var(--border);
+      padding: 10px 12px;
+      display: flex;
+      gap: 8px;
+      justify-content: center;
+    }
+    .sticky-bar a { flex: 1; max-width: 210px; text-align: center; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="topbar">
+      <button type="button" class="lang-btn" id="langToggle">Roman Urdu</button>
+    </div>
+    <div class="badge" data-en="PVTC Certified (Grade A) • HVACR Diploma • Gree & EcoStar Partner" data-ur="PVTC Certified (Grade A) • HVACR Diploma • Gree aur EcoStar Partner">PVTC Certified (Grade A) &bull; HVACR Diploma &bull; Gree &amp; EcoStar Partner</div>
+    <h1>Hamza Cooling Center &amp; PCB Specialist</h1>
+    <p data-en="Original gas charging with 8-day gas leak guarantee, DC inverter PCB repair, service, installation, and commercial AMC across Faisalabad." data-ur="Original gas charging (8 din ki gas leak guarantee ke sath), DC inverter PCB repair, service, installation, aur commercial AMC poore Faisalabad mein.">Original gas charging with 8-day gas leak guarantee, DC inverter PCB repair, service, installation, and commercial AMC across Faisalabad.</p>
+    <div class="btns">
+      <a class="btn btn-wa" id="waTopBtn" href="#bookingForm">WhatsApp: 0315-8690214</a>
+      <a class="btn btn-call" href="tel:+923158690214">Call: 0315-8690214</a>
+      <a class="btn btn-call" href="tel:+923290066956">Call: 0329-0066956</a>
+    </div>
+  </header>
+
+  <div class="trust-strip">
+    <div class="trust-item">8-Day Gas Leak Guarantee</div>
+    <div class="trust-item">100% Original Refrigerant</div>
+    <div class="trust-item">Certified PCB &amp; HVACR Team</div>
+  </div>
+
+  <main>
+    <h2 data-en="Verified Certifications & Authorization" data-ur="Tasdeeq Shuda Certificates aur Authorization">Verified Certifications &amp; Authorization</h2>
+    <div class="grid">
+      <div class="card">
+        <div class="cert-meta">PVTC Punjab &bull; 85% Marks (Grade A)</div>
+        <h3>Panel Control Board Repairing</h3>
+        <p>Ali Hamza — 196-hour practical course at VTI Data Darbar Lahore (Serial P/818899). Covers Inverter AC, Refrigerator, Fully Auto Washing Machine, and Microwave Oven PCBs.</p>
+      </div>
+      <div class="card">
+        <div class="cert-meta">AGT Institute Rawalpindi &bull; Grade A</div>
+        <h3>1-Year HVACR Diploma</h3>
+        <p>Completed May 2024 (Reg. #32187). Covers Heating &amp; Cooling Units, AHUs, Chiller Pumps &amp; Valves, and Compression Systems.</p>
+      </div>
+      <div class="card">
+        <div class="cert-meta">DWP Care &bull; Cert #FSD-2080093-98</div>
+        <h3>Gree | EcoStar Installation Partner</h3>
+        <p>Authorized Service Partner for Gree and EcoStar Product Installation in Faisalabad and surrounding areas.</p>
+      </div>
+    </div>
+
+    <h2 data-en="2027 Service & Repair Rates (Faisalabad)" data-ur="2027 Service aur Repair Rates (Faisalabad)">2027 Service &amp; Repair Rates (Faisalabad)</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>1 – 1.5 Ton Gas Charging</h3>
+        <div class="price">Rs. 13,000</div>
+        <p data-en="Original gas charging with 8-day gas leak guarantee." data-ur="Original gas charging aur 8 din ki gas leak guarantee ke sath.">Original gas charging with 8-day gas leak guarantee.</p>
+      </div>
+      <div class="card">
+        <h3>2 Ton Gas Charging</h3>
+        <div class="price">Rs. 15,000</div>
+        <p data-en="Original gas charging for split and inverter units." data-ur="Split aur inverter units ke liye original gas charging.">Original gas charging for split and inverter units.</p>
+      </div>
+      <div class="card">
+        <h3>4 Ton Floor-Standing Gas</h3>
+        <div class="price">Rs. 30,000</div>
+        <p data-en="Commercial gas charging for offices, halls, and showrooms." data-ur="Offices, halls, aur showrooms ke liye commercial gas charging.">Commercial gas charging for offices, halls, and showrooms.</p>
+      </div>
+      <div class="card">
+        <h3>Service &amp; Installation</h3>
+        <div class="price">Rs. 3,000 – 6,500</div>
+        <p>1–1.5 Ton: Rs. 3,000 | 2 Ton: Rs. 4,500 | 4 Ton Floor-Standing: Rs. 6,500.</p>
+      </div>
+      <div class="card">
+        <h3>Inverter AC PCB Repair</h3>
+        <div class="price">Rs. 6,000 – 18,000</div>
+        <p data-en="Specialist DC inverter kit repair. Final quote after fault check." data-ur="DC inverter kit specialist repair. Fault check ke baad final rate.">Specialist DC inverter kit repair. Final quote after fault check.</p>
+      </div>
+      <div class="card">
+        <h3>Copper Piping (Labour Only)</h3>
+        <div class="price">Rs. 150 / ft</div>
+        <p data-en="Labour charges only; copper pipe and insulation billed separately." data-ur="Sirf labour charges; copper pipe aur insulation material alag hoga.">Labour charges only; copper pipe and insulation billed separately.</p>
+      </div>
+    </div>
+
+    <div class="guarantee" data-en="8-Day Gas Leak Guarantee: Covers the flare nut or brazing joint leak-tested and fixed by our team during gas charging." data-ur="8 Din ki Gas Leak Guarantee: Gas charging ke dauran hamari team ki taraf se leak-test aur fix kiye gaye flare nut ya tanke (brazing joint) par laagu hai.">
+      8-Day Gas Leak Guarantee: Covers the flare nut or brazing joint leak-tested and fixed by our team during gas charging.
+    </div>
+    <div class="winter-note" data-en="All-Season Workshop: Inverter Refrigerator, Deep Freezer, Fully Automatic Washing Machine & Microwave Oven PCB repair available year-round, plus commercial AMC contracts." data-ur="Poora Saal Service: Inverter Fridge, Deep Freezer, Automatic Washing Machine aur Microwave Oven PCB repair aur commercial AMC poora saal dastyab hai.">
+      All-Season Workshop: Inverter Refrigerator, Deep Freezer, Fully Automatic Washing Machine &amp; Microwave Oven PCB repair available year-round, plus commercial AMC contracts.
+    </div>
+
+    <h2 data-en="Our Work & Workshop Gallery" data-ur="Hamare Kaam aur Workshop ki Tasveerein">Our Work &amp; Workshop Gallery</h2>
+    <div class="gallery">
+      <div class="photo-card"><img src="pcb-work.jpg" alt="Inverter AC PCB repair bench" /><span>Inverter AC PCB Bench Repair</span></div>
+      <div class="photo-card"><img src="gas-gauge.jpg" alt="Manifold gauge vacuum and gas charging" /><span>Vacuum &amp; Original Gas Charging</span></div>
+      <div class="photo-card"><img src="commercial-ac.jpg" alt="4-ton floor-standing commercial AC service" /><span>4-Ton Floor-Standing Commercial</span></div>
+      <div class="photo-card"><img src="pvtc-cert.jpg" alt="PVTC and HVACR certificates" /><span>Verified Certificates (Blur CNIC)</span></div>
+    </div>
+
+    <h2 data-en="Quick Booking & Workshop Location" data-ur="Quick Booking aur Workshop ka Pata">Quick Booking &amp; Workshop Location</h2>
+    <div class="split">
+      <div class="box">
+        <form id="bookingForm">
+          <label for="custName" data-en="Your Name" data-ur="Aap ka Naam">Your Name</label>
+          <input id="custName" type="text" required placeholder="e.g. Bilal Ahmed" />
+          <label for="custPhone" data-en="Phone Number" data-ur="Phone Number">Phone Number</label>
+          <input id="custPhone" type="tel" required placeholder="03XX-XXXXXXX" />
+          <label for="custArea" data-en="Area in Faisalabad" data-ur="Faisalabad ka Ilaqa">Area in Faisalabad</label>
+          <input id="custArea" type="text" required placeholder="e.g. Batala Colony, Madina Town" />
+          <label for="serviceType" data-en="Service Required" data-ur="Kaam ki Tafseel">Service Required</label>
+          <select id="serviceType">
+            <option>1–1.5 Ton Original Gas Charging (Rs. 13,000)</option>
+            <option>2 Ton Original Gas Charging (Rs. 15,000)</option>
+            <option>4 Ton Floor-Standing Gas Charging (Rs. 30,000)</option>
+            <option>1–1.5 Ton Service / Installation (Rs. 3,000)</option>
+            <option>2 Ton Service / Installation (Rs. 4,500)</option>
+            <option>4 Ton Service / Installation (Rs. 6,500)</option>
+            <option>Inverter AC PCB Repair (Rs. 6,000–18,000)</option>
+            <option>Fridge / Washing Machine / Microwave PCB Repair</option>
+            <option>Copper Piping Labour Only (Rs. 150/ft)</option>
+          </select>
+          <label for="custNotes" data-en="Fault / Error Code (Optional)" data-ur="Fault ya Error Code (Optional)">Fault / Error Code (Optional)</label>
+          <textarea id="custNotes" placeholder="Error code, ton, ya timing..."></textarea>
+          <button type="submit" class="btn btn-wa" data-en="Send Booking on WhatsApp" data-ur="WhatsApp par Booking Bhejein">Send Booking on WhatsApp</button>
+        </form>
+      </div>
+
+      <div class="box">
+        <h3>Workshop Address</h3>
+        <p style="margin-top:8px;color:var(--muted);">Ajmal Plaza, Opposite Telenor Franchise, Batala Colony, Satyana Road, Faisalabad</p>
+        <p style="margin-top:10px;"><strong>Call / WhatsApp:</strong> 0315-8690214<br /><strong>Second Line:</strong> 0329-0066956</p>
+        <p style="margin-top:10px;color:var(--muted);"><strong>Areas:</strong> Satayana Road, Batala Colony, Peoples Colony No. 2, Madina Town, Wapda City, Canal Road &amp; all Faisalabad.</p>
+        <div class="btns" style="justify-content:flex-start;margin-top:14px;">
+          <a class="btn" style="background:var(--primary);" target="_blank" rel="noopener" href="https://google.com">Open Google Maps</a>
+        </div>
+      </div>
+    </div>
+
+    <h2 data-en="Frequently Asked Questions" data-ur="Aksar Pooche Jane Wale Sawal">Frequently Asked Questions</h2>
+    <div class="faq">
+      <details>
+        <summary>8 din ki gas leak guarantee mein kya shamil hai?</summary>
+        <p>Gas charging ke dauran hamari team ki taraf se check aur fix kiye gaye flare nut ya brazing joint (tanke) par 8 din ki guarantee shamil hai.</p>
+      </details>
+      <details>
+        <summary>Kya Rs. 150/ft copper piping rate mein pipe shamil hai?</summary>
+        <p>Nahi, Rs. 150 per foot sirf labour charges hain; copper pipe aur insulation material market rate ke mutabiq alag bill hota hai.</p>
+      </details>
+      <details>
+        <summary>Inverter PCB repair ka final rate kab bataya jata hai?</summary>
+        <p>Bench check aur fault diagnosis ke baad Rs. 6,000 se Rs. 18,000 ke darmiyan final estimate bata kar kaam shuru kiya jata hai.</p>
+      </details>
+    </div>
+
+    <footer>
+      Hamza Cooling Center &amp; PCB Specialist &bull; Faisalabad
+    </footer>
+  </main>
+
+  <div class="sticky-bar">
+    <a class="btn btn-wa" id="waBottomBtn" href="#bookingForm">WhatsApp</a>
+    <a class="btn btn-call" style="background:#0f172a;border:none;" href="tel:+923158690214">0315-8690214</a>
+    <a class="btn btn-call" style="background:#334155;border:none;" href="tel:+923290066956">0329-0066956</a>
+  </div>
+
+  <script>
+    const waBase = "https://whatsapp.com";
+    const defaultMsg = "Assalam-o-Alaikum Hamza Cooling Center, mujhe AC service/repair book karwani hai.";
+    document.getElementById("waTopBtn").href = waBase + encodeURIComponent(defaultMsg);
+    document.getElementById("waBottomBtn").href = waBase + encodeURIComponent(defaultMsg);
+
+    let currentLang = "en";
+    const toggleBtn = document.getElementById("langToggle");
+    toggleBtn.addEventListener("click", () => {
+      currentLang = currentLang === "en" ? "ur" : "en";
+      toggleBtn.textContent = currentLang === "en" ? "Roman Urdu" : "English";
+      document.querySelectorAll("[data-en]").forEach((el) => {
+        el.textContent = el.getAttribute(currentLang === "en" ? "data-en" : "data-ur");
+      });
+    });
+
+    document.getElementById("bookingForm").addEventListener("submit", (e) => {
+      e.preventDefault();
+      const name = document.getElementById("custName").value.trim();
+      const phone = document.getElementById("custPhone").value.trim();
+      const area = document.getElementById("custArea").value.trim();
+      const service = document.getElementById("serviceType").value;
+      const notes = document.getElementById("custNotes").value.trim();
+      const msg = [
+        "Assalam-o-Alaikum Hamza Cooling Center,",
+        "Name: " + name,
+        "Phone: " + phone,
+        "Area: " + area,
+        "Service: " + service,
+        notes ? "Details: " + notes : ""
+      ].filter(Boolean).join("\n");
+      window.open(waBase + encodeURIComponent(msg), "_blank", "noopener");
+    });
+  </script>
+</body>
+</html>
